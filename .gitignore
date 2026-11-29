@@ -1,0 +1,14 @@
+# Secrets & keys (NEVER commit)
+*.key
+*.pem
+*.mnemonic
+.onyx_testnet_key.txt
+.env
+.env.*
+
+# Staging / build artifacts
+.deploy_staging/
+*.exe
+*.log
+node_modules/
+dist/
