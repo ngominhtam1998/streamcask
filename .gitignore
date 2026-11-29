@@ -8,6 +8,7 @@
 
 # Staging / build artifacts
 .deploy_staging/
+demo/*.mp4
 *.exe
 *.log
 node_modules/

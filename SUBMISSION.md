@@ -71,11 +71,15 @@ This will broadcast on **`onyx-1` (`https://rpc.onyx.testnets.gno.land:443`)**:
 
 Copy the resulting Onyx-1 transaction hashes from stdout into `README.md` and `SUBMISSION.md` and push (`git commit -am "docs: add live onyx-1 tx hashes" && git push`). Once deployed, `https://ngominhtam1998.github.io/streamcask/` will automatically switch from **Interactive Sandbox** to **Live On-Chain** on reload!
 
-### Step 3 — Record 90s Demo Video & Submit on DoraHacks
-- Record a quick `90–120s` screen capture walking through:
-  1. `https://onyx.testnets.gno.land/r/g1hgn99wf05pj3d6yuvmq8cpl30ph78ne8hah8m3/streamcask` (`gnoweb`)
-  2. `https://ngominhtam1998.github.io/streamcask/` (live ticking counters + SVG cancel-split scrubber + builder)
-  3. `gno test -v ./...` (`28/28 PASS`)
+### Step 3 — Demo Video Ready (`DEMO_LINK_NOTE`) & Submit on DoraHacks
+- **`DEMO_LINK_NOTE` (Broadcast 90s Demo MP4 Built & Verified):**
+  - **Local artifact (gitignored — do NOT commit `.mp4` binary):** `demo/streamcask_demo_90s.mp4` (`1920×1080` · `30fps` · `H.264 High yuv420p bt709` / `AAC 48kHz stereo` · `92.33s` · `28.3 MiB` · `-14.0 LUFS` / `-1.4 dBFS` true peak · `+faststart` web-ready).
+  - **Segments covered:**
+    1. `00:00–00:19` — Title, problem/solution & live `https://ngominhtam1998.github.io/streamcask/` (`onyx-1` live status, ticking stream rate, linear & 30d-cliff 4-step SVG cancel-split scrubbers).
+    2. `00:19–00:43` — Composable architecture (`p/streammath` 128-bit `MulDiv` + `SplitOnCancel` source live on `onyx.testnets.gno.land` + `r/streamcask` `gnoweb` UI & `:json` AI-agent endpoint).
+    3. `00:43–01:07` — Live Onyx-1 verification across Blocks `1497286`–`1497435` + Stream #3 atomic zero-dust cancel proof (`126,000 + 474,000 = 600,000 ugnot`, `vaultBalance == vaultLiability`, `solvent: true`).
+    4. `01:07–01:32` — Gno v1.8 security invariants (`cur.Previous()`, anti-phantom-deposit guard, CEI, `O(log n)` `avl.Tree`), `gno test -v ./...` (`31/31 PASS`), and closing CTA with all live links.
+  - **Embed Readiness:** Upload `demo/streamcask_demo_90s.mp4` directly to **YouTube (Unlisted or Public)** or attach directly in the **DoraHacks BUIDL** media field, then paste the hosted URL into the DoraHacks **Demo Video** link before final submit.
 - Submit BUIDL at **https://dorahacks.io/hackathon/gnome-tavern** before `2026-12-18 01:00 UTC`.
 
 ---
