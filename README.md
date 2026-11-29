@@ -7,11 +7,21 @@
 [![Live Companion](https://img.shields.io/badge/Live%20Web%20App-GitHub%20Pages-0e1b17?style=flat-square)](https://ngominhtam1998.github.io/streamcask/)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
 
-> **Live Web Companion:** https://ngominhtam1998.github.io/streamcask/  
-> **Target Onyx-1 Namespace:** `g1hgn99wf05pj3d6yuvmq8cpl30ph78ne8hah8m3`  
-> **Pure Package:** `gno.land/p/g1hgn99wf05pj3d6yuvmq8cpl30ph78ne8hah8m3/streammath`  
-> **Stateful Realm:** `gno.land/r/g1hgn99wf05pj3d6yuvmq8cpl30ph78ne8hah8m3/streamcask`  
-> **Native `gnoweb` URL (post-deploy):** `https://onyx.testnets.gno.land/r/g1hgn99wf05pj3d6yuvmq8cpl30ph78ne8hah8m3/streamcask`
+> **Live Web Companion (On-Chain Live):** https://ngominhtam1998.github.io/streamcask/  
+> **Live Onyx-1 Namespace:** `g1hgn99wf05pj3d6yuvmq8cpl30ph78ne8hah8m3`  
+> **Live Pure Package:** `gno.land/p/g1hgn99wf05pj3d6yuvmq8cpl30ph78ne8hah8m3/streammath` ([gnoweb](https://onyx.testnets.gno.land/p/g1hgn99wf05pj3d6yuvmq8cpl30ph78ne8hah8m3/streammath))  
+> **Live Stateful Realm:** `gno.land/r/g1hgn99wf05pj3d6yuvmq8cpl30ph78ne8hah8m3/streamcask` ([gnoweb](https://onyx.testnets.gno.land/r/g1hgn99wf05pj3d6yuvmq8cpl30ph78ne8hah8m3/streamcask))  
+
+### Verified Live `onyx-1` Deployment & On-Chain Transactions (`2026-11-29`)
+
+| Step | Action | Block Height | Transaction Hash | Result |
+|---:|---|---:|---|---|
+| 1 | `addpkg` `p/.../streammath` | `1497286` | `vbS5qlyXbciBhnnGawrrH5PEVRSXM4r77uPTOYxQfKs=` | Deployed (`25.21M` gas) |
+| 2 | `addpkg` `r/.../streamcask` | `1497288` | `RW/RLw6HvjC00XZKuK3bdHtpWeAuEJ+ns9WbygqTc/Q=` | Deployed (`71.35M` gas) |
+| 3 | `CreateStream` #1 (`1 GNOT` 1h Linear) | `1497420` | `wclwuHlmo7oAKcvwg8M8UAS+db1n/55F7+tuOmxB3AI=` | Live Streaming (`id=1`) |
+| 4 | `CreateStream` #2 (`2 GNOT` 30d Cliff + 4 Steps) | `1497433` | `wTLigtDDqlccbvnptp/vVg77ITqaSsrRcqPZ6TAvhPw=` | Cliff Locked (`id=2`) |
+| 5 | `CreateStream` #3 (`0.6 GNOT` Linear) | `1497434` | `Zx4pcZAWcHp6tIXGYvaGq6bvkIKmB0U6zCCYylk8lZc=` | Created (`id=3`) |
+| 6 | `Cancel` Stream #3 (Zero-Dust Prorated) | `1497435` | `P3vgT1jqJq6N/5qqjpElkOd+Xa+1ezoZp8OhkF6OmyE=` | `126,000` recipient + `474,000` sender (`0` dust, `solvent: true`) |
 
 ---
 

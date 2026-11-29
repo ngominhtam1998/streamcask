@@ -17,10 +17,15 @@
 ### Links
 - **GitHub Repository:** `https://github.com/ngominhtam1998/streamcask`
 - **Live Interactive Web Companion (GitHub Pages):** `https://ngominhtam1998.github.io/streamcask/`
-- **Target Onyx-1 `gnoweb` Realm URL (after 1-click faucet drip + deploy):**
-  `https://onyx.testnets.gno.land/r/g1hgn99wf05pj3d6yuvmq8cpl30ph78ne8hah8m3/streamcask`
-- **Target Onyx-1 Pure Package URL:**
-  `https://onyx.testnets.gno.land/p/g1hgn99wf05pj3d6yuvmq8cpl30ph78ne8hah8m3/streammath`
+- **Live Onyx-1 `gnoweb` Realm URL (DEPLOYED & VERIFIED ON-CHAIN):**
+  `https://onyx.testnets.gno.land/r/g1hgn99wf05pj3d6yuvmq8cpl30ph78ne8hah8m3/streamcask` (Block `1497288`, TX `RW/RLw6HvjC00XZKuK3bdHtpWeAuEJ+ns9WbygqTc/Q=`)
+- **Live Onyx-1 Pure Package URL (DEPLOYED & VERIFIED ON-CHAIN):**
+  `https://onyx.testnets.gno.land/p/g1hgn99wf05pj3d6yuvmq8cpl30ph78ne8hah8m3/streammath` (Block `1497286`, TX `vbS5qlyXbciBhnnGawrrH5PEVRSXM4r77uPTOYxQfKs=`)
+- **Live On-Chain Lifecycle Demo Transactions (`onyx-1`):**
+  - `CreateStream #1` (`1 GNOT` 1h linear payroll): Block `1497420`, TX `wclwuHlmo7oAKcvwg8M8UAS+db1n/55F7+tuOmxB3AI=`
+  - `CreateStream #2` (`2 GNOT` 30d cliff + 4-step grant): Block `1497433`, TX `wTLigtDDqlccbvnptp/vVg77ITqaSsrRcqPZ6TAvhPw=`
+  - `CreateStream #3` (`0.6 GNOT`): Block `1497434`, TX `Zx4pcZAWcHp6tIXGYvaGq6bvkIKmB0U6zCCYylk8lZc=`
+  - `Cancel Stream #3` (atomic zero-dust split `126,000` recipient + `474,000` sender = `600,000`, `solvent: true`): Block `1497435`, TX `P3vgT1jqJq6N/5qqjpElkOd+Xa+1ezoZp8OhkF6OmyE=`
 
 ### Short Project Description (Copy-Paste Ready)
 StreamCask is a composable, zero-dust native `ugnot` payment streaming and cliff-vesting payroll protocol built for Gno.land (`onyx-1`). Modeled around the tavern metaphor of tapping a cask drop-by-drop every second, StreamCask solves a core post-mainnet DAO & grant infrastructure gap on Gno.land: continuous contributor payroll, cliff-vested grants, stepped milestone tranches, and atomic prorated cancellations.
